@@ -1,0 +1,32 @@
+# Build outputs and local IDE files
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+/dist*/
+/distribuicao/
+/installer/
+# User data / authenticated sessions — NEVER COMMIT
+**/Data/
+**/MultiZap/
+**/WebView2/
+**/EBWebView/
+**/profiles/
+**/config.json
+**/config.json.bak
+**/portable.flag
+**/welcome-pending.flag
+*.log
+*.dmp
+*.pfx
+*.p12
+*.key
+*.pem
+.env
+.env.*
+*.zip
+*.exe
+*.dll
