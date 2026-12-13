@@ -1,6 +1,12 @@
-# ZapDuo — Your personal and work WhatsApp, together on one PC.
+<p align="center">
+  <img src="Assets/zapduo.png" width="120" alt="ZapDuo Logo">
+</p>
 
-**Free, independent, open-source Windows desktop manager for multiple WhatsApp Web accounts.**
+<h1 align="center">ZapDuo</h1>
+
+<p align="center">
+  Your personal and work WhatsApp, together on one PC.
+</p>
 
 [Português](docs/README.pt-BR.md) · [Official website / downloads](https://zapduo.com.br/) · [License](LICENSE) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
