@@ -1,0 +1,12 @@
+Extraia tudo em uma pasta gravavel e execute ZapDuo.exe.
+O .NET esta integrado. Se faltar WebView2, execute Verificar-Requisitos.bat.
+Os perfis novos ficam em Data, na pasta do aplicativo. Nao compartilhe Data.
+Nao ha garantia de portabilidade das sessoes entre computadores.
+Nao habilite inicializacao automatica se usar em pendrive.
+
+ZapDuo 2.5.0: mantenha todos os arquivos juntos; bibliotecas nativas podem ficar ao lado do EXE.
+Inicializacao automatica com Windows desabilitada no modo portatil.
+Para atualizar, feche totalmente o ZapDuo e preserve a pasta Data.
+
+No primeiro uso, escolha Portugues (Brasil), English ou Espanol.
+A escolha fica em Data/config.json e pode ser alterada em Configuracoes.

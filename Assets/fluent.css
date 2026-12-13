@@ -1,0 +1,12 @@
+/* MultiZap 1.1 — Fluent, preservando a paleta do WhatsApp */
+button, [role="button"] { border-radius: 10px !important; transition: background-color .15s ease, box-shadow .15s ease; }
+input, textarea { border-radius: 10px !important; }
+[role="search"] { border-radius: 12px !important; }
+[role="menu"], [role="dialog"] { border-radius: 12px !important; }
+[role="menuitem"] { border-radius: 8px !important; }
+#pane-side [role="row"] { border-radius: 8px !important; }
+button:focus-visible, [role="button"]:focus-visible { outline: 2px solid #25D366 !important; outline-offset: -2px; }
+::-webkit-scrollbar { width: 7px !important; height: 7px !important; }
+::-webkit-scrollbar-thumb { background: rgba(128,128,128,.38) !important; border-radius: 8px !important; }
+::-webkit-scrollbar-track { background: transparent !important; }
+@media (prefers-reduced-motion: reduce) { button, [role="button"] { transition: none !important; } }

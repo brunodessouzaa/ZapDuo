@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><DefaultItemExcludes>$(DefaultItemExcludes);dist/**;dist-setup/**;dist-portable/**;dist-portable-lite/**;distribuicao/**;installer/**;tests/**</DefaultItemExcludes><OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms><ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AssemblyName>ZapDuo</AssemblyName><Version>2.5.0</Version><Authors>Bruno de Souza</Authors><Company>Bruno de Souza</Company><Product>ZapDuo</Product><Copyright>© 2026 Bruno de Souza</Copyright><RepositoryUrl>https://github.com/brunodessouzaa/ZapDuo</RepositoryUrl><RepositoryType>git</RepositoryType><PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression><Description>Gerenciador de contas do WhatsApp Web</Description><ApplicationIcon>Assets\zapduo.ico</ApplicationIcon></PropertyGroup>
+  <ItemGroup><PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3537.50" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Assets/zapduo.png" LogicalName="ZapDuo.BrandPng" /><EmbeddedResource Include="Assets/zapduo.ico" LogicalName="ZapDuo.Icon" /><EmbeddedResource Include="Assets/zapduo-white.png" LogicalName="ZapDuo.WhiteBrandPng" /><EmbeddedResource Include="Assets/zapduo-white.ico" LogicalName="ZapDuo.WhiteIcon" /><EmbeddedResource Include="Assets/fluent.css" LogicalName="ZapDuo.FluentCss" /></ItemGroup>
+  <Target Name="RemoveWebView2WpfReference" BeforeTargets="ResolveAssemblyReferences" Condition="'$(UseWindowsForms)' == 'true' and '$(UseWPF)' != 'true'">
+    <ItemGroup>
+      <Reference Remove="@(Reference)" Condition="'%(Reference.Filename)' == 'Microsoft.Web.WebView2.Wpf'" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup><AssemblyMetadata Include="BuildDateUtc" Value="$([System.DateTime]::UtcNow.ToString('yyyy-MM-dd'))" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Assets/Themes/*.css" LogicalName="ZapDuo.Themes.%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Assets/Languages/*.json" LogicalName="ZapDuo.Languages.%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup>
+    <AssemblyMetadata Include="RepositoryUrl" Value="$(RepositoryUrl)" />
+    <EmbeddedResource Include="LICENSE" LogicalName="ZapDuo.License" />
+    <None Update="LICENSE;THIRD-PARTY-NOTICES.txt;COPYRIGHT.md" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

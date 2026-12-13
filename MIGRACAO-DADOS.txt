@@ -1,0 +1,26 @@
+ZAPDUO 2.5.0 — REVISÃO DO DIRETÓRIO DE DADOS
+
+Novo diretório instalado: %LOCALAPPDATA%\ZapDuo
+Diretório anterior: %LOCALAPPDATA%\MultiZap
+Portátil: Data ao lado do executável, sem alterações.
+
+ANTES DE ATUALIZAR
+1. Feche o ZapDuo antigo completamente pela bandeja. Feche também versões antigas do MultiZap, se houver.
+2. Faça uma cópia privada da pasta de dados com o aplicativo fechado. Ela contém sessões autenticadas; não compartilhe.
+3. Instale/execute a nova compilação. A migração ocorre antes da leitura da configuração, sob o mutex compartilhado entre versões.
+
+COMPORTAMENTO
+- Se apenas a pasta antiga existir, ela é renomeada integralmente para ZapDuo no mesmo volume. Configurações, avatares, perfis legados e compartilhados permanecem juntos, sem conversão de perfis.
+- Se a pasta antiga não existir, o caminho novo é usado normalmente.
+- Se ambas existirem e a antiga contiver dados, o aplicativo interrompe a inicialização. Não mescla nem sobrescreve arquivos. Faça backup de ambas, identifique a pasta correta e, com o aplicativo fechado, renomeie a outra para um nome de backup antes de tentar novamente. Não apague dados autenticados.
+- Se a operação falhar (permissões, arquivos em uso ou link de diretório), não há fallback para uma pasta nova vazia. Corrija a causa e tente novamente.
+- Caminhos personalizados de download externos não são alterados; confira caminhos personalizados que apontavam para dentro da pasta antiga.
+- Novas instalações usam Programs\ZapDuo; atualizações podem manter a pasta do executável anterior para não duplicar instalações. AppId e mutex internos históricos permanecem por compatibilidade.
+- Não volte a executar uma versão antiga após migrar. A preservação efetiva das sessões deve ser confirmada no Windows; o WebView2 pode solicitar nova autenticação.
+
+TESTES NO WINDOWS
+- Instalação limpa: confirmar criação de ZapDuo e ausência de MultiZap.
+- Atualização: verificar idioma, contas, login, temas, PIN, notificações e perfis após a migração.
+- Conflito: criar ambas as pastas com dados de teste; verificar bloqueio sem perda de arquivos.
+- Portátil: confirmar que não move nem acessa os dados instalados para migração.
+- Executar Testar-Politica-Memoria.bat (inclui testes de migração) e Gerar-Distribuicao.bat.

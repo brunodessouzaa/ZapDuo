@@ -30,3 +30,5 @@
 *.zip
 *.exe
 *.dll
+
+/Publicar-GitHub.bat

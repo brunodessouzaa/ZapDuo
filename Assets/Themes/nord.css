@@ -1,0 +1,30 @@
+/* ZapDuo — nord. Experimental selectors; no network resources. */
+:root, body, #app, .dark {
+  --zapduo-bg: #2e3440; --zapduo-panel: #3b4252; --zapduo-header: #434c5e;
+  --zapduo-out: #426078; --zapduo-in: #3b4252; --zapduo-text: #eceff4;
+  --zapduo-muted: #c2cbd9; --zapduo-accent: #88c0d0; --zapduo-border: #4c566a;
+  --app-background: var(--zapduo-bg) !important;
+  --background-default: var(--zapduo-panel) !important;
+  --background-default-hover: var(--zapduo-header) !important;
+  --background-default-active: var(--zapduo-header) !important;
+  --panel-background: var(--zapduo-panel) !important;
+  --panel-header-background: var(--zapduo-header) !important;
+  --conversation-panel-background: var(--zapduo-bg) !important;
+  --incoming-background: var(--zapduo-in) !important;
+  --outgoing-background: var(--zapduo-out) !important;
+  --primary: var(--zapduo-text) !important;
+  --secondary: var(--zapduo-muted) !important;
+  --text-primary: var(--zapduo-text) !important;
+  --text-secondary: var(--zapduo-muted) !important;
+  --border-list: var(--zapduo-border) !important;
+  --WDS-color-background-surface: var(--zapduo-panel) !important;
+  --WDS-color-background-surface-emphasized: var(--zapduo-header) !important;
+  --WDS-color-content-default: var(--zapduo-text) !important;
+  --WDS-color-content-secondary: var(--zapduo-muted) !important;
+}
+#pane-side, #side { background-color: var(--zapduo-panel) !important; color: var(--zapduo-text); }
+#main { background-color: var(--zapduo-bg) !important; color: var(--zapduo-text); }
+#main header, #side header, #main footer { background-color: var(--zapduo-header) !important; color: var(--zapduo-text); }
+#main .message-in .copyable-text { background-color: var(--zapduo-in) !important; color: var(--zapduo-text) !important; }
+#main .message-out .copyable-text { background-color: var(--zapduo-out) !important; color: var(--zapduo-text) !important; }
+#pane-side [role="row"]:hover { background-color: var(--zapduo-header) !important; }

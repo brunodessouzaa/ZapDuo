@@ -1,0 +1,11 @@
+ZapDuo 2.5.0 Portable Lite (x64)
+Extraia TODOS os arquivos em uma pasta gravavel. Nao execute dentro do ZIP.
+Requer .NET Desktop Runtime 10 x64 e WebView2 Evergreen.
+Se necessario, execute Verificar-Requisitos.bat.
+As bibliotecas nativas ficam ao lado do executavel, sem extracao automatica.
+Os perfis e configuracoes ficam em Data. Nao compartilhe essa pasta.
+A inicializacao automatica com Windows fica desabilitada no modo portatil.
+Nao ha garantia de portabilidade das sessoes entre computadores.
+
+No primeiro uso, escolha Portugues (Brasil), English ou Espanol.
+A escolha fica em Data/config.json e pode ser alterada em Configuracoes.
