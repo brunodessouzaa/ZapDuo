@@ -1,4 +1,4 @@
-# ZapDuo — Smart Memory Edition
+# ZapDuo — Your personal and work WhatsApp, together on one PC.
 
 **Free, independent, open-source Windows desktop manager for multiple WhatsApp Web accounts.**
 
